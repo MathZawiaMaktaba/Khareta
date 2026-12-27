@@ -144,7 +144,7 @@ const bookPages = {
 const bookPdfs = {
   "الميكانيكا المتوسطة": "mechanics.pdf",
   "المدخل لطرق التدريس": "teaching.pdf",
-  " الرياضة ٢": "https://drive.google.com/file/d/1lLcdUJW3GU_A67BJViFBZg9vaf1yQhXZ/view?usp=drivesdk",
+    "الرياضة ٢": "1798117988921..pdf",
 };
 
 // الكتب اللي ما عندهاش محتوى فوق
