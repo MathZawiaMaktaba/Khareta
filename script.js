@@ -268,7 +268,7 @@ function openReader(book, slot) {
     fillSide(behind, sides[i + 1]);
   }
   currentPdf = bookPdfs[book.title.trim()];
-  hint.textContent = "واضغط مطولاً لفتح PDF";
+  hint.textContent = "اضغط مطولاً لفتح PDF";
   turn(0);
   reader.classList.add("show");
   setTimeout(() => turn(1), 500); // الغلاف ينفتح بروحه
